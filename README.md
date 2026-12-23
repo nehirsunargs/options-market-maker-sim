@@ -63,7 +63,7 @@ lob-simulator/
 │       ├── greeks_hot_path.cpp       # pybind11 batch Greeks (C++)
 │       ├── setup.py                  # build script
 │       └── bindings.py               # Python wrapper, pure-Python fallback, buffer cache
-└── tests/                             # 96 tests, one file per module above
+└── tests/                             # 101 tests, one file per module above
 ```
 
 ---
@@ -290,7 +290,7 @@ Caching resolves the small-n inefficiency: at 5 instruments, performance improve
 # install dependencies
 pip install pytest matplotlib numpy pandas pybind11 --break-system-packages
 
-# run the test suite (96 tests)
+# run the test suite (101 tests)
 python3 -m pytest tests/ -v
 
 # build the C++ extension (optional — everything works without it, just slower)
